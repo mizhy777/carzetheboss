@@ -1,0 +1,6 @@
+{
+  "name": "CARZE BOSS",
+  "description": "Beats Profesionales para Artistas. Trap, Reggaeton y Drill instrumentals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
